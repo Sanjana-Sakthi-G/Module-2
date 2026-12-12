@@ -28,3 +28,4 @@ result(num1, num2)
 1
 ```
 ## Result
+The program defines the result function and computes the remainder using the modulo operator %.
