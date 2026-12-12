@@ -23,3 +23,4 @@ print(binary_value)
 ```
 
 ## Result
+The program converts 16 to its binary representation 0b10000 using bin().
